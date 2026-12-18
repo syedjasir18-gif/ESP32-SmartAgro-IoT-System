@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "author": "JASIR S A",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": -120,
+      "left": 300,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "soil",
+      "top": 150,
+      "left": 300,
+      "attrs": {
+        "value": "200"
+      }
+    },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 280,
+      "left": 300,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "pump",
+      "top": 30,
+      "left": 500,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz",
+      "top": 150,
+      "left": 500,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["esp:3V3", "dht1:VCC", "red", []],
+    ["esp:GND.1", "dht1:GND", "black", []],
+    ["esp:15", "dht1:SDA", "green", []],
+
+    ["esp:3V3", "soil:VCC", "red", []],
+    ["esp:GND.1", "soil:GND", "black", []],
+    ["esp:34", "soil:SIG", "green", []],
+
+    ["esp:VIN", "lcd1:VCC", "red", []],
+    ["esp:GND.1", "lcd1:GND", "black", []],
+    ["esp:21", "lcd1:SDA", "green", []],
+    ["esp:22", "lcd1:SCL", "blue", []],
+
+    ["esp:18", "pump:A", "green", []],
+    ["esp:GND.1", "pump:C", "black", []],
+
+    ["esp:19", "buzz:1", "green", []],
+    ["esp:GND.1", "buzz:2", "black", []]
+  ],
+  "dependencies": {}
+}
