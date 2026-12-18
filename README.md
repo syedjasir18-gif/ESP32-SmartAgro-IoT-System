@@ -53,3 +53,10 @@ ESP32 and Wokwi Simulator
 
 JASIR S A,
 Electronics and Communication Engineering
+
+## Project Simulation
+
+The following image shows the SmartAgro
+system running in Wokwi simulation.
+
+![SmartAgro Simulation](smartagro-preview.png)
