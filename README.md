@@ -40,8 +40,7 @@ the irrigation indicator turns OFF.
 ## Simulation
 
 Wokwi Simulation Link:
-PASTE_YOUR_WOKWI_LINK_HERE
-
+(https://wokwi.com/projects/483725753881179137)
 ## Programming
 
 Arduino C++
@@ -52,5 +51,5 @@ ESP32 and Wokwi Simulator
 
 ## Developer
 
-Syed Jasir
+JASIR S A,
 Electronics and Communication Engineering
