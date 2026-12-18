@@ -59,4 +59,4 @@ Electronics and Communication Engineering
 The following image shows the SmartAgro
 system running in Wokwi simulation.
 
-![SmartAgro Simulation](smartagro-preview.png)
+<img width="1904" height="873" alt="smartagro-preview png" src="https://github.com/user-attachments/assets/197d6a10-7f68-4ae1-b50f-5790d4976ef8" />
